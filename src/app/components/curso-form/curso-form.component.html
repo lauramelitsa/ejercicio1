@@ -1,0 +1,24 @@
+
+<h2>Registro de Cursos</h2>
+
+<form (ngSubmit)="registrarCurso()">
+
+  <input type="text"
+         [(ngModel)]="nuevoCurso.nombre"
+         name="nombre"
+         placeholder="Nombre del curso">
+
+  <input type="number"
+         [(ngModel)]="nuevoCurso.duracion"
+         name="duracion"
+         placeholder="Duración">
+
+  <select [(ngModel)]="nuevoCurso.nivel" name="nivel">
+    <option>Básico</option>
+    <option>Intermedio</option>
+    <option>Avanzado</option>
+  </select>
+
+  <button type="submit">Registrar</button>
+
+</form>

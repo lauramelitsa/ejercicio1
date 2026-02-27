@@ -1,0 +1,125 @@
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f3efff; /* morado muy suave */
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url('https://i.pinimg.com/736x/82/25/9a/82259a7193bc58d04df0ea92737e2f5d.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Título principal */
+h1 {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 30px;
+  text-align: center;
+  background-color: #4b2aad;
+}
+
+/* Subtítulos */
+h2 {
+  width: 100%;
+  max-width: 550px;
+  color: #5f3dc4;
+  margin-bottom: 10px;
+}
+
+/* Tarjetas */
+form, .card {
+  background-color: #b5aae6;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(75, 42, 173, 0.15);
+  max-width: 550px;
+  width: 100%;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #dcd6f7;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #7b5cff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(123, 92, 255, 0.2);
+}
+
+/* Botones principales */
+button {
+  background-color: #7b5cff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #5f3dc4;
+}
+
+/* Botón eliminar */
+button.delete {
+  background-color: #e03131;
+}
+
+button.delete:hover {
+  background-color: #c92a2a;
+}
+
+/* Separación entre botones */
+.card button {
+  margin-right: 8px;
+}
+
+/* Estado del curso */
+.estado {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Activo */
+.activo {
+  background-color: #e6fcf5;
+  color: #087f5b;
+}
+
+/* Inactivo */
+.inactivo {
+  background-color: #ffe3e3;
+  color: #c92a2a;
+}
+
+/* Mensaje cuando no hay cursos */
+.empty {
+  max-width: 550px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+  border-radius: 16px;
+  color: #7b5cff;
+  font-weight: bold;
+  box-shadow: 0 8px 25px rgba(75, 42, 173, 0.15);
+}
